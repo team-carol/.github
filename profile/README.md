@@ -35,6 +35,7 @@ SEGA 계정 정보를 받지 않고, 사용자가 이미 로그인해 둔 브라
 | [**carol-issue**](https://github.com/team-carol/carol-issue) | Discord 제보를 받아 AI로 GitHub Issue 초안을 만들고 GitHub App으로 발행하는 triage 서비스. carol 본체와 HTTP API로 분리 | TypeScript · OpenAPI / Scalar |
 | [**carol-ops**](https://github.com/team-carol/carol-ops) | carol 운영 대시보드. Docker 컨테이너 상태 확인과 설정 값 편집 | Go · React · Docker |
 | [**.github**](https://github.com/team-carol/.github) | 이 프로필과 조직 전체 기본 커뮤니티 파일 | — |
+| [**carol-live**](https://github.com/team-carol/carol-live) | maimai DX용 유튜브 스트리밍 앱입니다. | Kotlin |
 
 ## STACK
 
